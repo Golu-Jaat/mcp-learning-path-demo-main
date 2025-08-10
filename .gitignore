@@ -1,0 +1,9 @@
+﻿venv/
+v/
+.env
+*.pyc
+__pycache__/
+.streamlit/
+.idea/
+.vscode/
+.DS_Store
